@@ -1,140 +1,96 @@
 Interview anoynme du campus d'Epitech
 
 
-1) Est ce que tu utilises les sites de rencontre ?  Si oui depuis quand utilise-tu les sites de rencontre ?
-
-2) Quelle est ta motivation à utiliser un site de rencontre ?
-
-3) Qu'est ce qui te pousse a swipper a droite / matcher avec un profil (honnêtement)?
-
-4) Quel site de rencontre te vient à l'esprit en premier
-
-5) Accepterais tu de payer pour un abonnement ou autre fonctionnalité payante?
-
-6) Qu'est ce qui te frustre sur les sites de rencontres ?
-
-7) Quelles fonctionnalités aimerais- tu sur un site de rencontres ?
-
-8) Quel est ton avis sur les sites de rencontres en general?
-
-9) Quelle est ta phrase d'accroche pour aborder quelqu'un ? Ou ta méthode ?
-
-
 interview 1: Femmes de 35 ans
 
 -----
-*Utilisation des sites de rencontre ? :* Personne 1: non / Personne 2: non Personne 3: non 
+*Utilisation des sites de rencontre ? :* Personne 1: non / Personne 2: non / Personne 3: non 
 
-*Quelle est ta motivation à utiliser un site de rencontre ?* trouver l'amour sérieux (pour les 3 personnes)
+*Quelle est ta motivation à utiliser un site de rencontre ?* Trouver l'amour sérieux (pour les 3 personnes)
 
-*Raison de swipper a droite / matcher avec un profil (honnêtement)?* bg de fou / bonne description /drôle et beau 
+*Raison de swipper a droite / matcher avec un profil (honnêtement)?* Bg de fou / bonne description /drôle et beau 
 
 *Site de rencontre qui te vient à l'esprit en premier* Meetic (2 personnes), tinder, fruitz
 
-*Pret a payer pour un abonnement/fonctionnalité payante?* non pas payer/ pas mainteant
+*Pret a payer pour un abonnement/fonctionnalité payante?* Non pas payer/ pas mainteant
 
-*Source de frustration ?* faux profils  - menteurs - foutages de gueules - fous 
+*Source de frustration ?* Faux profils  - menteurs - foutages de gueules - fous 
 
-*Fonctionnalités souhaitee?* vérification id - transmettre à une ami par sécurité -
+*Fonctionnalités souhaitee?* Vérification id - transmettre à une ami par sécurité -
 
-*Avis general?* négatif pour la plupart - cela depend de l'application, Meetic est mieux vu que tinder 
+*Avis general?* Négatif pour la plupart - cela depend de l'application, Meetic est mieux vu que tinder 
 
 *Phrase / méthode d'accroche ?* "The only gym I know it's jim carrey"
 
-![Image](./src/application.png "Application")
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Interview anoynme du campus d'Epitech
-
-
-1) Est ce que tu utilises les sites de rencontre ?  Si oui depuis quand utilise-tu les sites de rencontre ?
-
-2) Quelle est ta motivation à utiliser un site de rencontre ?
-
-3) Qu'est ce qui te pousse a swipper a droite / matcher avec un profil (honnêtement)?
-
-4) Quel site de rencontre te vient à l'esprit en premier
-
-5) Accepterais tu de payer pour un abonnement ou autre fonctionnalité payante?
-
-6) Qu'est ce qui te frustre sur les sites de rencontres ?
-
-7) Quelles fonctionnalités aimerais- tu sur un site de rencontres ?
-
-8) Quel est ton avis sur les sites de rencontres en general?
-
-9) Quelle est ta phrase d'accroche pour aborder quelqu'un ? Ou ta méthode ?
-
-
-interview 1: Femmes de 35 ans
+Interview 2: Un jeune homme de 25 et femme jeune 25 ans
 
 -----
-1) Est ce que tu utilises les sites de rencontre ?  Si oui depuis quand utilise-tu les sites de rencontre ?
+*Utilisation des sites de rencontre ? :* Oui depuis 4 ans (femme) / oui pour tester (homme)
 
-non, non et non 
+*Quelle est ta motivation à utiliser un site de rencontre ?* Pas d'objectif particulier (femme) au feeling (homme)
 
-2) Quelle est ta motivation à utiliser un site de rencontre ?
-trouver l'amour sérieux x3
+*Raison de swipper a droite / matcher avec un profil (honnêtement)?* Criteres physiques
 
-3) Qu'est ce qui te pousse a swipper a droite / matcher avec un profil (honnêtement)?
+*Site de rencontre qui te vient à l'esprit en premier* Hinge pour les deux
 
-bg de fou - bonne description drôle et beau 
+*Pret a payer pour un abonnement/fonctionnalité payante?* Non (femme) oui peux etre (homme)
+
+*Source de frustration ?* Les catfish
+
+*Fonctionnalités souhaitee?* Verification des profils
+
+*Avis general?* Neutre, pas de meprise envers
+
+*Phrase / méthode d'accroche ?* --
 
 
-4) Quel site de rencontre te vient à l'esprit en premier
+Interview 3: Deux jeunes hommes de 20 ans et une jeune femme de 20 ans
+-----
+*Utilisation des sites de rencontre ? :* oui (homme), non (le reste)
 
-Meetic x2, tinder, fruitz
+*Quelle est ta motivation à utiliser un site de rencontre ?* Coup d'un soir (homme) / sérieux (le reste)
+ 
+*Raison de swipper a droite / matcher avec un profil (honnêtement)?* Critere physique et personalite
 
-5) Accepterais tu de payer pour un abonnement ou autre fonctionnalité payante?
+*Site de rencontre qui te vient à l'esprit en premier* Tinder (deux hommes) Meetic (femme)
 
-no pas payer - pas mtn c
+*Pret a payer pour un abonnement/fonctionnalité payante?* Non
 
-6) Qu'est ce qui te frustre sur les sites de rencontres ?
+*Source de frustration ?* Personne mal intentionnes
 
-faux profils  - menteurs - foutages de gueules - fous 
+*Fonctionnalités souhaitee?* Verification des profils / Fake / Ghosting 
 
-7) Quelles fonctionnalités aimerais- tu sur un site de rencontres ?
+*Avis general?* Neutre, pas de meprise envers
 
-vérification id - transmettre à une ami par sécurité -
+*Phrase / méthode d'accroche ?* « T’es dispo ce soir »
 
-8) Quel est ton avis sur les sites de rencontres en general?
 
-négatif pour la plupart - cela depend de l'application, Meetic est mieux vu que tinder 
+----
 
-9) Quelle est ta phrase d'accroche pour aborder quelqu'un ? Ou ta méthode ?
 
-"The only gym I know it's jim carrey"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ![Image](./src/application.png "Application")
 
