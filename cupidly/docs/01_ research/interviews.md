@@ -15,7 +15,9 @@ Interview anoynme du campus d'Epitech
 
 7) Quelles fonctionnalités aimerais- tu sur un site de rencontres ?
 
-8) Quelle est ta phrase d'accroche pour aborder quelqu'un ? Ou ta méthode ?
+8) Quel est ton avis sur les sites de rencontres en general?
+
+9) Quelle est ta phrase d'accroche pour aborder quelqu'un ? Ou ta méthode ?
 
 
 interview 1: Femmes de 35 ans
@@ -24,13 +26,37 @@ interview 1: Femmes de 35 ans
 1) Est ce que tu utilises les sites de rencontre ?  Si oui depuis quand utilise-tu les sites de rencontre ?
 
 sadara,non, non et non 
+
+2) Quelle est ta motivation à utiliser un site de rencontre ?
 trouver l'amour sérieux x3
-Meetic x2, tinder, fruitz
-faux profils  - menteurs - foutages de gueules - fous 
+
+3) Qu'est ce qui te pousse a swipper a droite / matcher avec un profil (honnêtement)?
+
 bg de fou - bonne description drôle et beau 
-vérification id - transmettre à une zami par sécurité - 
-no pas payer - pas mtn 
-négatif - Meetic dépends de l'appli tinder 
+
+
+4) Quel site de rencontre te vient à l'esprit en premier
+
+Meetic x2, tinder, fruitz
+
+5) Accepterais tu de payer pour un abonnement ou autre fonctionnalité payante?
+
+no pas payer - pas mtn c
+
+6) Qu'est ce qui te frustre sur les sites de rencontres ?
+
+faux profils  - menteurs - foutages de gueules - fous 
+
+7) Quelles fonctionnalités aimerais- tu sur un site de rencontres ?
+
+vérification id - transmettre à une ami par sécurité -
+
+8) Quel est ton avis sur les sites de rencontres en general?
+
+négatif pour la plupart - cela depend de l'application, Meetic est mieux vu que tinder 
+
+9) Quelle est ta phrase d'accroche pour aborder quelqu'un ? Ou ta méthode ?
+
 "The only gym I know it's jim carrey"
 
 ![Image](./src/application.png "Application")
