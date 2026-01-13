@@ -112,27 +112,35 @@ Voici les resultats:
 
 
 ![Image](./src/utilisation_site_rencontre.png "Utilisation")
+
 *On remarque ici qu’environ un tiers des personnes interrogées utilisent des sites de rencontre.*
 
 ![Image](./src/motivation_principale.png "Motivation")
+
 *On comprend que la majorité des utilisateurs souhaitent quelque chose de concret.*
 
 ![Image](./src/critere_swipe.png "Critere")
+
 *Cela nous permet de savoir quels éléments mettre en avant sur notre site.*
 
 ![Image](./src/application.png "Application")
+
 *Nous nous intéressons en priorité à ces applications et de pourquoi elles fonctionnent aussi bien*
 
 ![Image](./src/pret_a_payer.png "Payant")
+
 *On s'interesse a comment monetiser l'application et des eventuelles possibilitees associées.*
 
 ![Image](./src/source_de_frustration.png "Frustation")
+
 *Les faux profils font partie de nos priorités principales.*
 
 ![Image](./src/fonctionalite_souhaitee.png "Fonctionalite")
+
 *On voit que plusieurs choses reviennent régulièrement et n’ont pas été traitées par les autres sites.*
 
 ![Image](./src/methode_approche.png "Approche")
+
 *--*
 
 Toutes ces données sont très précieuses pour nous et nous les utiliserons de près pour la suite.      
