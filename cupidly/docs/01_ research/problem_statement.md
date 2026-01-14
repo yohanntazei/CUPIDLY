@@ -1,6 +1,4 @@
 
-
-
 **1. Réduire la superficialité des rencontres**
 
 Aujourd’hui, beaucoup d’applis de rencontre comme Tinder sont critiquées parce qu’elles se basent presque uniquement sur le physique. Avec le système de swipe, on juge quelqu’un en quelques secondes, souvent juste à partir de ses photos.
