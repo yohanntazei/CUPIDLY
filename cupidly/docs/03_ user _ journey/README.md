@@ -43,7 +43,7 @@ personnes intéressantes. Elle est attirée par les profils drôles et se méfie
 
 ### Parcours de Quentin - [`user_journey2.md`](./user_journey2.md) 
 
-Quentin, 21 ans, employé, est un habitué des sites de rencontre. Il aime multiplier les rencontres et recherche surtout de l’**attention** et de la **validation**. Il est frustré par le **ghosting** fréquent sur les applis classiques.
+Quentin, 21 ans, employé, est un habitué des sites de rencontre. Il aime multiplier les rencontres et recherche surtout de l’attention et de la validation. Il est frustré par le ghosting fréquent sur les applis classiques.
 
 > Ce parcours montre comment Cupidly peut répondre au besoin de visibilité et de dynamisme de Quentin tout en améliorant la qualité des échanges.
 
