@@ -45,15 +45,6 @@ Pour chaque application, nous décrivons :
 
 Ce fichier rassemble les comptes rendus de plusieurs **interviews** réalisés auprès de personnes d’âges et de profils différents (hommes et femmes, motivations variées : relation sérieuse, coups d’un soir, curiosité, etc.) auquels les mêmes questions ont été posées :
 
-  - 1) Est ce que tu utilises les sites de rencontre ? Si oui depuis quand utilise-tu les sites de rencontre ?
-  - 2) Quelle est ta motivation à utiliser un site de rencontre ?
-  - 3) Qu'est ce qui te pousse a swipper a droite / matcher avec un profil (honnêtement)?
-  - 4) Quel site de rencontre te vient à l'esprit en premier
-  - 5) Accepterais tu de payer pour un abonnement ou autre fonctionnalité payante?
-  - 6) Qu'est ce qui te frustre sur les sites de rencontres ?
-  - 7) Quelles fonctionnalités aimerais- tu sur un site de rencontres ?
-  - 8) Quelle est ta phrase d'accroche pour aborder quelqu'un ? Ou ta méthode ?
-
 On y trouve donc :
 - les habitudes d’utilisation des sites de rencontre,
 - les motivations principales (recherche de relation sérieuse, curiosité, etc.),
