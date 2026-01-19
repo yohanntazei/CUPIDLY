@@ -13,7 +13,7 @@ Le dossier [`02_personas`](../02_%20personas/) contient les fichiers suivants :
 - [`persona_1.md`](./persona_1.md)  
 - [`persona_2.md`](./persona_2.md)  
 
-> Chaque fichier ddécrit la situation d'un utilisateur : ses habitudes, sa motivation afin de comprendre au mieux les besoins spécifiques et attentes ainsi que les points de frustrations que l'utilisateur rencontrent lors de l'utilisation des apps de rencontre.
+> Chaque fichier décrit la situation d'un utilisateur : ses habitudes, sa motivation afin de comprendre au mieux les besoins spécifiques et attentes ainsi que les points de frustrations que l'utilisateur rencontrent lors de l'utilisation des apps de rencontre.
 
 ---
 
