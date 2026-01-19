@@ -40,7 +40,7 @@ Quentin est un homme de 21 ans, employé, habitué des applications de rencontre
 
 ---
 
-## Lien avec les autres dossiers de [`docs/`](.../)
+## Lien avec les autres dossiers de [`docs/`](../)
 
 - Le dossier [`01_research`](../01_%20research/) contient les **entretiens, benchmarks et analyses**
   qui ont servi de base à la définition de ces personas.

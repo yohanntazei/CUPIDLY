@@ -49,7 +49,7 @@ Quentin, 21 ans, employé, est un habitué des sites de rencontre. Il aime multi
 
 ---
 
-## Lien avec les autres dossiers de [`docs/`](.../)
+## Lien avec les autres dossiers de [`docs/`](../)
 
 - Le dossier [`01_research`](../01_%20research/) contient les **entretiens, benchmarks et analyses**
   qui ont permis de comprendre le contexte et les besoins utilisateurs.
