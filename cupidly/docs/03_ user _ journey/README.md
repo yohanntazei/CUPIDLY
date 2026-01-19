@@ -4,7 +4,7 @@ Ce dossier regroupe les **parcours d’utilisation détaillés** des principaux 
 Il s’inscrit dans la phase « Product Design », plus précisément dans la partie **« Personas and User Journey »**, il comporte le **scénario d’usage principal, étape par étape, avec points de friction et opportunités**.
 
 L’objectif de ce dossier est :
-- de raconter comment chaque persona découvre et utilise Cupidly dans une situation typique ;
+- de raconter comment chaque persona découvre et utilise Cupidly dans une situation typique :
 - de mettre en évidence leurs **appréhensions**, **motivations** et **frustrations** à chaque étape ;
 - d’identifier des **opportunités d’amélioration produit** qui serviront ensuite pour les wireframes,
   les mockups et la définition du MVP.
@@ -24,7 +24,7 @@ Le dossier [`03_user_journey`](../03_%20user%20_%20journey/) contient les fichie
 
 ## Détail des fichiers
 
-Chaque parcours se compose en 5 grandes étapes.
+Chaque parcours se compose en 5 grandes étapes :
 
   1. **Découverte de l’application**
   2. **Création du profil**
@@ -37,8 +37,6 @@ Chaque parcours se compose en 5 grandes étapes.
 Camille, 25 ans, étudiante, souhaite faire des rencontres plus authentiques et échanger avec des
 personnes intéressantes. Elle est attirée par les profils drôles et se méfie des faux profils.
 
-
-
 > Ce parcours met en avant comment Cupidly rassure une utilisatrice méfiante en valorisant le contenu et la qualité des échanges plutôt que l’apparence seule.
 
 ---
@@ -46,12 +44,6 @@ personnes intéressantes. Elle est attirée par les profils drôles et se méfie
 ### Parcours de Quentin - [`user_journey2.md`](./user_journey2.md) 
 
 Quentin, 21 ans, employé, est un habitué des sites de rencontre. Il aime multiplier les rencontres et recherche surtout de l’**attention** et de la **validation**. Il est frustré par le **ghosting** fréquent sur les applis classiques.
-
-1. **Découverte de l’application**
-2. **Création du profil**
-3. **Découverte des profils**
-4. **Interaction avec un contenu**
-5. **Début de la conversation**
 
 > Ce parcours montre comment Cupidly peut répondre au besoin de visibilité et de dynamisme de Quentin tout en améliorant la qualité des échanges.
 
