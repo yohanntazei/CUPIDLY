@@ -1,35 +1,53 @@
-# 02_personas – 
+# 02_personas – Profils utilisateurs
 
-Ce dossier regroupe les **différents profils d'utilisateurs** ainsi que **leurs motivations**, **habitudes** **frustrations** s'intégrant dans la phase « Product Design » du projet.
+Ce dossier regroupe les **différents profils d’utilisateurs cibles** de l’application Cupidly ainsi que leurs **objectifs**, **motivations**, **comportements** et **frustrations**. Il s’intègre dans la phase
+« Product Design » plus précisément la partie **Personas and User Journey**.
 
-L’objectif de cette phase est de comprendre le contexte des applications de rencontre, les usages réels des utilisateurs, leurs frustrations et leurs attentes, afin de formuler clairement le problème que notre produit cherche à résoudre et de définir des objectifs mesurables pour le MVP.
+Les personas permettent de :
+- mettre un visage et une histoire derrière nos utilisateurs ;
+- guider les décisions de conception (fonctionnalités, ton, parcours, priorisation du MVP) ;
+- assurer la cohérence entre la **recherche utilisateur** et les **parcours d’utilisation** décrits dans [`03_user_journey`](../03_%20user%20_%20journey/).
 
 ---
 
 ## Structure du dossier
 
-Le dossier [`02_personas`](../02_%20personas/) contient les fichiers suivants :
+Le dossier [`02_personas`](../02_%20personas/) contient les fichiers suivants :
 
 - [`persona_1.md`](./persona_1.md)  
-- [`persona_2.md`](./persona_2.md)  
+- [`persona_2.md`](./persona_2.md)
 
-> Chaque fichier décrit la situation d'un utilisateur : ses habitudes, sa motivation afin de comprendre au mieux les besoins spécifiques et attentes ainsi que les points de frustrations que l'utilisateur rencontrent lors de l'utilisation des apps de rencontre.
+> Chaque fichier décrit un **persona** : un utilisateur type avec son contexte, ses habitudes sur les apps de rencontre, ses attentes, ses motivations profondes et les principaux points de friction rencontrés sur les solutions existantes.
 
 ---
 
-## Détail des fichiers 
+## Détail des fichiers
 
-[`persona_1.md`](./persona_1.md)
 
-  - Une femme de 25 ans s'appelant Camille, étudiante, souhaitant faire des rencontres et envie d'echanger avec des personnes intéressantes. Qui privilégie les profils drôles et n'aime pas les faux profils.
+### Camille - [`persona_1.md`](./persona_1.md)
 
-[`persona_2.md`](./persona_2.md)
+Camille est une femme de 25 ans, étudiante, qui utilise les applications de rencontre de manière occasionnelle (Tinder, Hinge). Elle cherche surtout des **rencontres naturelles** et des échanges intéressants.
 
-  - Une homme de 21 ans s'appelant Quentin, employé, habitué des sites de rencontres. Aimant enchaîner les rencontres pour son besoin d'attention et priviliégie le physique et est frustré par le ghosthing.
+> Camille représente un profil en quête d’**authenticité** et de **qualité d’échange**, ce qui justifie le positionnement de Cupidly autour du **contenu** et des interactions plus naturelles.
 
-## Lien avec les autres dossiers de [`docs/`](../)
+---
 
-### Dans le dossier [`03_user_journey`](../03_%20user%20_%20journey/) : 
+### Quentin - [`persona_2.md`](./persona_2.md) 
 
-- [user_journey1.md](../03_%20user%20_%20journey/user_jouney1.md) met en perspective le comportement de Camille lors de l'utilisation de l'application Cupidly.
-- [user_journey2.md](../03_%20user%20_%20journey/user_jouney2.md) met en perspective le comportement de Quentin lors de l'utilisation de l'application Cupidly.
+Quentin est un homme de 21 ans, employé, habitué des applications de rencontre (notamment Tinder). Il utilise régulièrement ces plateformes et cherche à **enchaîner rapidement les rencontres**, tout en combattant un sentiment de solitude.
+
+> Quentin illustre un utilisateur pour qui le **physique** reste important, mais qui souffre du manque de continuité dans les conversations. Cupidly doit donc proposer un système qui favorise des échanges plus engageants et limite le ghosting tout en conservant une dimension visuelle attractive.
+
+---
+
+## Lien avec les autres dossiers de [`docs/`](.../)
+
+- Le dossier [`01_research`](../01_%20research/) contient les **entretiens, benchmarks et analyses**
+  qui ont servi de base à la définition de ces personas.
+- Le présent dossier [`02_personas`](../02_%20personas/) formalise ces profils sous forme de
+  **personas détaillés**.
+- Le dossier [`03_user_journey`](../03_%20user%20_%20journey/) traduit ensuite ces personas en
+  **parcours d’utilisation concrets**, utilisés pour concevoir :
+  - les écrans ([`04_wireframes`](../04_%20wireframes/)),
+  - les maquettes ([`05_mockups`](../05_%20mockups/)),
+  - puis le prototype et la définition du MVP.
