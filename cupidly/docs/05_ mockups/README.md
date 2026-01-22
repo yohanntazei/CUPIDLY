@@ -81,7 +81,7 @@ Les mockups intègrent plusieurs principes d’accessibilité afin de rendre l�
 - **Structuration des contenus** : l’information est organisée par blocs logiques (sections de formulaire, carte de post, zone de messages) permettant d’être facilement parcourue visuellement et plus tard convertis simplement dans un autre language.
 
 
-Ces décisions d’accessibilité devront être respectées lors du passage au prototype interactif dans [`06_prototype`](../06_%20prototype/) puis au développement du MVP dans le dossier [`mvp/`](.../mvp/).
+Ces décisions d’accessibilité devront être respectées lors du passage au prototype interactif dans [`06_prototype`](../06_%20prototype/) puis au développement du MVP dans le dossier [`mvp/`](../../mvp/).
 
 ## Lien avec les autres dossiers de [`docs/`](../)
 
