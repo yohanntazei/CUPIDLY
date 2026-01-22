@@ -50,4 +50,7 @@ L'image montre la maquette de la page de message entre deux utilisateurs :
 
 ## Lien avec les autres dossiers de [`docs/`](../)
 
-Ce dossier permet la conception des mockups dans [`05_mockups`](../05_%20mockups/)avant d'enfin passer au **prototype** et à la **définition du MVP**.
+Ce dossier permet la conception des mockups dans [`05_mockups`](../05_%20mockups/), il permet aussi **la conception du premier prototype** dans [`06_prototype`](../06_%20prototype/). Les écrans définis ici reprennent :
+- les besoins identifiés dans [`01_research`](../01_research/),
+- les attentes des personas de [`02_personas`](../02_personas/),
+- le parcours principal décrit dans [`03_user_journey`](../03_user_journey/),
