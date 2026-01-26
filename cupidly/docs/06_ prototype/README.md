@@ -45,7 +45,7 @@ Etant un prototype il se limité à certaines interactions dont les suivantes :
 ### Fil d'actualité
 
 #### Interaction(s) : 
-  - Barre de navigation bas : 
+  - Barre de navigation bas : [₁](#interactions--5)
     - Bouton `Fil` coloré indiquant la page actuelle.
     - Bouton `Profil` non-coloré ***(ramenant à la page `Profil` (relative au profil de l'utilisateur)).***
     - Bouton `Message` non-coloré ***(ramenant à la page `Messages` (montrant la ou les conversation(s) relatives à l'utilisateur)).***
