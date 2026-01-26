@@ -67,4 +67,4 @@ Etant un prototype il se limité à certaines interactions dont les suivantes :
 ### Messages
 
 #### Interaction(s) :
-  -   - Barre de navigation bas : voir [₁](#interactions--5)
+  - Barre de navigation bas : voir [₁](#interactions--5)
