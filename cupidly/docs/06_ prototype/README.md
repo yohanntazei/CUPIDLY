@@ -68,3 +68,7 @@ Etant un prototype il se limité à certaines interactions dont les suivantes :
 
 #### Interaction(s) :
   - Barre de navigation bas : voir [₁](#interactions--5)
+
+## Lien avec les autres dossiers de [`docs/`](../)
+
+Ce dossier permet **la création du protocole de test** dans [`07_feedback`](../07_%20feedback/), il permet aussi la défénition des priorités dans [`08_prioritization`](../08_prioritization/).
