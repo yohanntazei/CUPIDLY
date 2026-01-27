@@ -37,4 +37,4 @@
 
 ---
 
-> Les testers ont montré une certaine appréciation commune du design de l 'application ainsi que de son principe. Toutefois certaines améliorations ont été évoquées comme la taille de la police de certains texts, les photos de profils dans le fil d'actualité, des limites de "Match" pour se focaliser sur certaines personnes (ajouter une page "Mes Matchs" par ailleurs). Un des tester a tout de même exprimer une retissance par rapport au Principe de vérification d'identité le décrivant comme **intrusif**.
+> Les testers ont montré une certaine appréciation commune du design de l 'application ainsi que de son principe. Toutefois certaines améliorations ont été évoquées comme la taille de la police de certains texts, les photos de profils dans le fil d'actualité, des limites de "Match" pour se focaliser sur certaines personnes (ajouter une page "Mes Matchs" par ailleurs). Un des tester a tout de même exprimer une retissance par rapport au Principe de vérification d'identité le décrivant comme *intrusif*. **Aucun problème ni sources de confusions** recensés lors des phases de test.
