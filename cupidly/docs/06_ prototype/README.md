@@ -1,8 +1,8 @@
-# 05_mockups – Maquettes hautes fidélités
+# 06_prototype – Prototype
 
 Ce dossier regroupe le lien vers le prototype ainsi que quelques indications sur celui-ci.
 
-Il s’inscrit dans la phase « Product Design », plus précisément dans la partie « UX Design ». Il comporte les **différentes maquettes des pages de l'application** qui seront ensuite intégrées dans le prototype fonctionnel.
+Il s’inscrit dans la phase « Product Design », plus précisément dans la partie « UX Design ». Il comporte le **lien vers le prototype ainsi que des détails le concernant.**
 
 ---
 
