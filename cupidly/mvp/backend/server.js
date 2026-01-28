@@ -1,15 +1,24 @@
-const express = require('express');
-const cors = require('cors');
-const app = express();
+const express = require('express')
+const cors = require('cors')
 
-app.use(cors());
-app.use(express.json());
+const app = express()
+app.use(cors())
+app.use(express.json())
+
+let posts = [
+  { id: 1, author: "Alice", content: "J’adore débattre d’idées." },
+  { id: 2, author: "Bob", content: "La philosophie me passionne." }
+]
 
 app.get('/api/posts', (req, res) => {
-  res.json([
-    { id: 1, author: 'Alice', content: 'J’aime les idées qui bousculent.' },
-    { id: 2, author: 'Bob', content: 'La philosophie est mon terrain de jeu.' }
-  ]);
-});
+  res.json(posts)
+})
 
-app.listen(5000, () => console.log('Backend running on port 5000'));
+app.post('/api/posts', (req, res) => {
+  const { author, content } = req.body
+  const newPost = { id: posts.length + 1, author, content }
+  posts.push(newPost)
+  res.status(201).json(newPost)
+})
+
+app.listen(5000, () => console.log("Backend running on port 5000"))

@@ -1,17 +1,22 @@
 version: '3.8'
-services:
-  frontend:
-    build: ./frontend
-    ports:
-      - "3000:3000"
-    volumes:
-      - ./frontend:/app
-    depends_on:
-      - backend
 
+services:
   backend:
     build: ./backend
+    container_name: cupidly-backend
     ports:
       - "5000:5000"
     volumes:
       - ./backend:/app
+    command: ["node", "server.js"]
+
+  frontend:
+    build: ./frontend
+    container_name: cupidly-frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+    command: ["npm", "run", "dev"]
+    depends_on:
+      - backend
