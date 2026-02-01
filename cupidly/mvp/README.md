@@ -24,7 +24,6 @@ src/
 
 ### 1. Écran d'accueil
 - **Objectif** : Page d'accueil avec introduction à l'application
-- **Composants** : Section hero, points forts des fonctionnalités, boutons CTA
 - **Animations** : Effets de fondu et de glissement avec Framer Motion
 
 ### 2. Création de Profil
