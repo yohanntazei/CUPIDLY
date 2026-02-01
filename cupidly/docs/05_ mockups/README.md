@@ -86,7 +86,7 @@ Ces décisions d’accessibilité devront être respectées lors du passage au p
 ## Lien avec les autres dossiers de [`docs/`](../)
 
 Ce dossier permet **la conception du premier prototype** dans [`06_prototype`](../06_%20prototype/). Les écrans définis ici reprennent :
-- les besoins identifiés dans [`01_research`](../01_research/),
-- les attentes des personas de [`02_personas`](../02_personas/),
-- le parcours principal décrit dans [`03_user_journey`](../03_user_journey/),
-- et serviront de base aux tests utilisateurs et aux arbitrages de priorisation dans [`07_feedback`](../07_feedback/) et [`08_prioritization`](../08_prioritization/).
+- les besoins identifiés dans [`01_research`](../01_%20research/),
+- les attentes des personas de [`02_personas`](../02_%20personas/),
+- le parcours principal décrit dans [`03_user_journey`](../03_%20user%20_%20journey/),
+- et serviront de base aux tests utilisateurs et aux arbitrages de priorisation dans [`07_feedback`](../07_%20feedback/) et [`08_prioritization`](../08_%20prioritization/).

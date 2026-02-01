@@ -72,4 +72,4 @@ Etant un prototype il se limité à certaines interactions dont les suivantes :
 
 ## Lien avec les autres dossiers de [`docs/`](../)
 
-Ce dossier permet **la création du protocole de test** dans [`07_feedback`](../07_%20feedback/), il permet aussi la défénition des priorités dans [`08_prioritization`](../08_prioritization/).
+Ce dossier permet **la création du protocole de test** dans [`07_feedback`](../07_%20feedback/), il permet aussi la défénition des priorités dans [`08_prioritization`](../08_%20prioritization/).
