@@ -16,7 +16,7 @@ Durant la phase de test des testers voici **le protocole suivi:**
 6. `Profil du correspondant` - Appui sur le bouton de navigation bas *Profil*
 <br> > redirection vers le `Profil utilisateur`
 
-> Le schéma rigoureux et identique à chaque testers permetterais la mise en lumière de sources de confusion possiblement communes, de porblèmes récurrents ainsi que de points d'améliorations. 
+> Le schéma rigoureux et identique à chaque testers permetterait la mise en lumière de sources de confusion possiblement communes, de problèmes récurrents ainsi que de points d'améliorations. 
 
 ---
 
