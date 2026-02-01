@@ -23,7 +23,7 @@ Must / Should / Could / Won’t
 * Édition / suppression de post
 * Like / commentaire sur un post
 
-> Ces fonctionnalités sont un "énorme plus", elles permettent une meilleur interaction entre les utilisateurs et l'app mais ici ne seront pas forcément présentes pour le bon foncitonnement minime de l'app.
+> Ces fonctionnalités sont un "énorme plus", elles permettent une meilleur interaction entre les utilisateurs et l'app mais ici ne seront pas forcément présentes pour le bon fonctionnement minime de l'app.
 
 ## Could:
 

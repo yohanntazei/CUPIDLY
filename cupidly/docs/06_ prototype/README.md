@@ -10,7 +10,8 @@ Il s’inscrit dans la phase « Product Design », plus précisément dans la pa
 
 Le dossier [`06_prototype`](../06_%20prototype/) ne contient que ce README.md avec le lien du prototype.
 
-Le proptotype est disponible via le lien suivant : https://www.figma.com/design/ib9cwP8p199Ex2dez1Um1c/Cupidly-Prototype?node-id=0-1&t=sUo5hO8N1dRTU6gd-1
+Le proptotype est disponible via le lien suivant :
+<br> https://www.figma.com/design/ib9cwP8p199Ex2dez1Um1c/Cupidly-Prototype?node-id=0-1&t=sUo5hO8N1dRTU6gd-1
 
 ## Détails du prototype
 

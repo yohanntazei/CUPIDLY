@@ -1,8 +1,8 @@
-# **Test protocole Prototype Cupdily**
+# Test protocol Prototype Cupdily
 
 ## Phase de test du prototype Cupidly
 
-Durant la phase de test des utilisateurs voici **le protocole suivi:**
+Durant la phase de test des testers voici **le protocole suivi:**
 
 1. `Page d'acceuil` - Appui sur le bouton *Commencer l'aventure* <br> > redirection vers `Créer votre profil`
 2. `Créer votre profil` - Appui sur le bouton *Continuer*
