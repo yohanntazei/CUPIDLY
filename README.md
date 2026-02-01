@@ -46,9 +46,11 @@ cd git@github.com:EpitechBachelorPromo2028/B-TBM-100-PAR-1-1-yowl-19.git
 
 ```bash
 cd cupidly/mvp
-docker compose up --build
+npm install
+npm run build
+npm run preview
 
-# Le serveur se lance par défaut sur http://localhost:5173
+# Le serveur se lance par défaut sur http://localhost:4173
 ```
 
 ---
@@ -58,9 +60,7 @@ docker compose up --build
 
 | Composant | Technologie | Justification |
 |-----------|-------------|---------------|
-| **Frontend** | React/Vite | Framework moderne, expérience utilisateur optimisée |
-| **Conteneurisation** | Docker | Environnement reproductible, déploiement simplifié |
-| **Orchestration** | Docker Compose | Gestion simplifiée |
+| **Frontend** | React/Vite/Framer | Framework moderne, expérience utilisateur optimisée |
 
 ---
 
