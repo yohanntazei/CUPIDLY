@@ -10,8 +10,8 @@ L’objectif de cette phase est de comprendre le contexte des applications de re
 
 Le dossier [`01_research`](../01_%20research/) contient les fichiers suivants :
 
+- [`interviews.md`](./interviews.md) 
 - [`benchmark.md`](./benchmark.md)  
-- [`interviews.md`](./interviews.md)  
 - [`problem_statement.md`](./problem_statement.md) 
 - [`objectives_contraints.md`](./objectives_contraints.md)
 - le sous-dossier [`src/`](./src/) contenant les visuels utilisés dans la partie interviews.
@@ -21,25 +21,6 @@ Le dossier [`01_research`](../01_%20research/) contient les fichiers suivants :
 ---
 
 ## Détail des fichiers
-
-### [`benchmark.md`](./benchmark.md)
-
-Ce document présente un **benchmark** de plusieurs solutions existantes :
-- **Tinder**
-- **Hinge**
-- **Twitter (X)**
-
-Pour chaque application, nous décrivons :
-- l’objectif principal,
-- le fonctionnement général,
-- les points positifs,
-- les limites identifiées,
-- ce que nous en retirons pour notre propre produit.
-
-
-> De ces différents points découlent des constats nourrissant l’idée de combiner la **mise en relation** des applis de rencontre avec la **richesse de contenu** des réseaux sociaux.
-
----
 
 ### [`interviews.md`](./interviews.md)
 
@@ -61,16 +42,22 @@ La seconde partie du document synthétise ces données sous forme de **graphique
 
 ---
 
-### [`problem_statement.md`](./problem_statement.md)
+### [`benchmark.md`](./benchmark.md)
 
-Ce document formule le **problème central** que notre application cherche à résoudre, en s’appuyant sur le benchmark et les interviews.
+Ce document présente un **benchmark** de plusieurs solutions existantes :
+- **Tinder**
+- **Hinge**
+- **Twitter (X)**
 
-Les axes principaux sont :
-- **Réduire la superficialité des rencontres**
-- **Faciliter les conversations après le match**
-- **Créer des connexions basées sur de vrais intérêts communs**
+Pour chaque application, nous décrivons :
+- l’objectif principal,
+- le fonctionnement général,
+- les points positifs,
+- les limites identifiées,
+- ce que nous en retirons pour notre propre produit.
 
-> Le fichier conclut sur l’idée d’une application qui combine les forces de Tinder (mise en relation) et de Twitter (expression par le contenu) pour favoriser des échanges plus naturels, moins superficiels et plus alignés avec les affinités réelles des utilisateurs.
+
+> De ces différents points découlent des constats nourrissant l’idée de combiner la **mise en relation** des applis de rencontre avec la **richesse de contenu** des réseaux sociaux.
 
 ---
 
@@ -95,6 +82,19 @@ On y trouve :
 - **Critères de réussite du MVP** notamment : 
   - Le concept est compris rapidement.  
   - Le contenu partagé facilite le démarrage et la qualité des conversations.
+
+---
+
+### [`problem_statement.md`](./problem_statement.md)
+
+Ce document formule le **problème central** que notre application cherche à résoudre, en s’appuyant sur le benchmark et les interviews.
+
+Les axes principaux sont :
+- **Réduire la superficialité des rencontres**
+- **Faciliter les conversations après le match**
+- **Créer des connexions basées sur de vrais intérêts communs**
+
+> Le fichier conclut sur l’idée d’une application qui combine les forces de Tinder (mise en relation) et de Twitter (expression par le contenu) pour favoriser des échanges plus naturels, moins superficiels et plus alignés avec les affinités réelles des utilisateurs.
 
 ---
 
