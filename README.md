@@ -124,5 +124,3 @@ Ce projet est réalisé dans le cadre du Projet "YOWL".
 Par Ethan Vuillard, Khaled Arayed, Zied Ben Rhouma et Yohann Falana.
 <br>
 @Cupidly - 2026.
-
-Tag :
